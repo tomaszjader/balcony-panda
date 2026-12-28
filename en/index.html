@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BalconyPanda — Pandas on the Balcony</title>
+  <meta name="description" content="Meet Brush and Dumpling, the pandas on the eleventh floor. Scroll through their film, listen to the crunch of bamboo and plan a snack and a nap.">
+  <meta name="theme-color" content="#fffdf7">
+  <link rel="canonical" href="https://tomaszjader.github.io/balcony-panda/en/">
+  <link rel="alternate" hreflang="pl" href="https://tomaszjader.github.io/balcony-panda/">
+  <link rel="alternate" hreflang="en" href="https://tomaszjader.github.io/balcony-panda/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tomaszjader.github.io/balcony-panda/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://tomaszjader.github.io/balcony-panda/">
+  <meta property="og:url" content="https://tomaszjader.github.io/balcony-panda/en/">
+  <meta property="og:title" content="BalconyPanda — Pandas on the Balcony">
+  <meta property="og:description" content="Brush counts bamboo leaves. Dumpling falls asleep at three.">
+  <meta property="og:image" content="https://tomaszjader.github.io/balcony-panda/assets/balkon.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../panda.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css?v=1">
+  <script defer src="../app.js?v=1"></script>
+</head>
+<body id="start">
+<a class="skip" href="#pandy">Skip to content</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="sound" viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><path d="M2 17h20M6 21h12M6 17a6 6 0 0 1 12 0M12 3v4M3 7l3 3m15-3-3 3M1 13l2 1m20-1-2 1"/></symbol>
+</svg>
+<header>
+  <div class="bar">
+    <a class="brand" href="#start"><img src="../panda.svg" width="48" height="42" alt="">Balcony<span>Panda</span></a>
+    <nav id="nav" aria-label="Main menu">
+      <a href="#pandy">Meet the pair</a>
+      <a href="#kalkulator">Break timer</a>
+      <a href="#pytania">FAQ</a>
+      <a class="mobile-contact" href="#kontakt">Contact</a>
+    </nav>
+    <a href="#kontakt" class="pill top">Contact <svg class="up"><use href="#arrow"/></svg></a>
+    <details class="language">
+      <summary aria-label="Choose language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>EN<i></i></summary>
+      <div>
+        <a href="../" lang="pl" hreflang="pl">Polski</a>
+        <a href="../en/" lang="en" hreflang="en" aria-current="page">English</a>
+        <a href="../zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      </div>
+    </details>
+    <button class="toggle" hidden aria-controls="nav" aria-expanded="false" aria-label="Menu"><i></i><i></i></button>
+  </div>
+</header>
+<main>
+  <section class="reel" aria-label="Brush and Dumpling share some bamboo">
+    <div class="stage">
+      <div class="scene">
+        <img src="../assets/balkon.jpg" alt="Two giant pandas sit on a sunny balcony. The larger one holds a sprig of bamboo in its paws." fetchpriority="high" width="1920" height="1084">
+        <video playsinline preload="none" muted aria-hidden="true"></video>
+      </div>
+      <div class="intro">
+        <div class="kicker"><svg><use href="#sun"/></svg> Morning on the eleventh floor</div>
+        <h1>Pandas on <br><em>the balcony.</em></h1>
+        <p>Brush counts the bamboo leaves.<br>Dumpling falls asleep at three.</p>
+        <div class="actions">
+          <a class="pill" href="#pandy">Meet the pair <svg class="down"><use href="#arrow"/></svg></a>
+          <button id="listen" hidden><span><svg><use href="#sound"/></svg></span><b>Listen</b></button>
+        </div>
+        <span id="sound-status" role="status"></span>
+      </div>
+      <div class="strip" hidden>
+        <a href="#pandy" class="scroll"><svg class="down"><use href="#arrow"/></svg>Scroll to bring the scene to life</a>
+        <div class="meter" aria-hidden="true"><span id="time">0:00</span><i></i>0:05</div>
+      </div>
+    </div>
+  </section>
+  <section id="pandy" class="wrap duo">
+    <figure>
+      <img src="../assets/duet.jpg" alt="Brush munches on bamboo while Dumpling naps with her head in his lap." width="800" height="1060" loading="lazy">
+      <figcaption>Brush &amp; Dumpling</figcaption>
+    </figure>
+    <div>
+      <div class="kicker">Around the neighbourhood</div>
+      <h2>Who gets the<br><em>last leaf?</em></h2>
+      <p>On the eleventh floor, breakfast is shared equally. One leaf for Brush, one for Dumpling. At the third leaf, Brush felt a weight settle in his lap. Dumpling was already snoring.</p>
+      <p>Brush tucked the last leaf behind her ear. An hour later, Dumpling woke up and asked who’d brought her breakfast in bed.</p>
+      <a class="link" href="#kalkulator">Take a break <svg class="down"><use href="#arrow"/></svg></a>
+    </div>
+  </section>
+  <section id="kalkulator" class="breaks">
+    <div class="wrap">
+      <div class="kicker">Break planner and timer</div>
+      <h2>A snack first, <em>then a nap.</em></h2>
+      <p>Choose how long to snack and nap, then set the number of breaks per day. The timer runs one break and switches to nap time automatically.</p>
+      <form class="calc">
+        <div class="controls">
+          <label for="snack">Snack time <output for="snack">5 min</output></label>
+          <input type="range" id="snack" min="1" max="30" value="5">
+          <label for="nap">Nap time <output for="nap">15 min</output></label>
+          <input type="range" id="nap" min="1" max="45" value="15">
+          <label for="breaks">Breaks per day <output for="breaks">2</output></label>
+          <input type="range" id="breaks" min="1" max="8" value="2">
+          <small>Changing either duration resets the timer.</small>
+          <button type="reset">Reset</button>
+        </div>
+        <div class="result" aria-live="polite" aria-atomic="true">
+          <h3>Daily break time</h3>
+          <strong id="total">40 min</strong>
+          <div class="split">One break <b id="single">20 min</b></div>
+          <div class="split">Daily nap time <b id="naps">30 min</b></div>
+        </div>
+        <div class="timer" hidden>
+          <div class="clock"><span id="phase" role="status">Snack time</span><b role="timer" id="clock">05:00</b></div>
+          <div class="track"><progress value="0" max="1" aria-label="Overall break progress"></progress><span id="notice" role="status"></span></div>
+          <button type="button" class="pill" id="play">Start break</button>
+          <button type="button" id="restart">Reset timer</button>
+        </div>
+      </form>
+    </div>
+  </section>
+  <section class="wrap duo faq" id="pytania">
+    <div>
+      <div class="kicker">Questions from the neighbours</div>
+      <h2>Who’s <em>snoring?</em></h2>
+      <details open><summary>How can I tell the pandas apart?</summary>
+        <p>Brush sits on the left guarding the bamboo. Dumpling is on the right. If you lose sight of her, look for an extra pair of ears in Brush’s lap.</p></details>
+      <details><summary>Do the pandas really live on a balcony?</summary>
+        <p>Brush and Dumpling are fictional neighbours. The images, film and sound were created with Higgsfield. No panda had to take the lift to the eleventh floor.</p></details>
+      <details><summary>How can I hear the pandas?</summary>
+        <p>Choose “Listen” at the top to play the film with sound. Scrolling moves the film forwards or backwards in silence. With reduced motion on, the film only plays when you start it.</p></details>
+      <details><summary>What happens after snack time?</summary>
+        <p>The timer switches to the nap countdown automatically. You can pause and resume it. Keep the page open. A message on screen marks the end of the break, with no alarm sound.</p></details>
+    </div>
+    <figure><img src="../assets/przerwa.jpg" alt="A panda timer, a green cup and a mandarin on a wooden balcony table." width="720" height="954" loading="lazy"></figure>
+  </section>
+  <section id="kontakt">
+    <div class="wrap duo">
+      <div><div class="kicker">Contact</div>
+        <h2>Post for the<br><em>eleventh floor.</em></h2>
+        <p>What should we call the balcony timer? Write to the creator of this page. Dumpling suggests “Five More Minutes”.</p>
+        <a class="link" href="mailto:tomasz.jader@gmail.com">tomasz.jader@gmail.com <svg class="up"><use href="#arrow"/></svg></a>
+      </div>
+      <form id="letter" hidden>
+        <label for="name">Name</label><input id="name" autocomplete="given-name" required maxlength="60" placeholder="What’s your name?">
+        <label for="message">Message</label><textarea id="message" rows="4" required maxlength="1000" placeholder="Dear Brush and Dumpling…"></textarea>
+        <div class="actions"><button type="submit" class="pill">Open email app <svg class="up"><use href="#arrow"/></svg></button>
+        <button id="copy" type="button">Copy message</button></div>
+        <small role="status">You’ll review and send the message in your email app.</small>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a class="brand" href="#start"><img src="../panda.svg" alt="" width="44" height="40">Balcony<span>Panda</span></a>
+  <a href="#start">Back to top ↑</a>
+  <div class="balconies" role="navigation" aria-labelledby="balconies-title">
+    <strong class="balconies-title" id="balconies-title">Other balconies</strong>
+    <div class="balconies-list">
+      <a href="https://tomaszjader.github.io/balcony-farm/en/" hreflang="en">BalconyFarm <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-cow/en/" hreflang="en">BalconyCow <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-pig/en/" hreflang="en">BalconyPig <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-cat/en/" hreflang="en">BalconyCat <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-capybara/en/" hreflang="en">BalconyCapybara <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-rat/en/" hreflang="en">BalconyRat <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-dog/en/" hreflang="en">BalconyDog <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-alpaca/en/" hreflang="en">BalconyAlpaca <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-beaver/en/" hreflang="en">BalconyBeaver <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
+
+
+
